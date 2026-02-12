@@ -1,0 +1,10 @@
+{
+  "name": "feature-churn-tracker-server",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local dev server for feature churn tracker",
+  "dependencies": {
+    "express": "^4.21.2",
+    "node-fetch": "^2.7.0"
+  }
+}
